@@ -16,6 +16,8 @@ Python-Numpy-Pandas-Matplotlib-and-Seaborn/
 │   └── PYTHON_Sea_Born/
 │
 └── README.md
+
+
 Folder	Library	Focus
 PYTHON_NUM_PY	NumPy	Arrays, indexing, slicing, math operations, broadcasting
 PYTHON_PANDAS	Pandas	Series, DataFrames, data cleaning, filtering, grouping, merging
