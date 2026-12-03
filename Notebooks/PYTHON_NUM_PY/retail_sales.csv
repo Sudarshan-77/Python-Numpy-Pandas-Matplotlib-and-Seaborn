@@ -1,0 +1,31 @@
+OrderID,OrderDate,CustomerID,CustomerName,Gender,Age,City,Category,Product,Quantity,UnitPrice,Discount,PaymentMethod,Salesperson,Region
+1001,2025-01-03,C001,Ram Sharma,Male,24,Kathmandu,Electronics,Laptop,1,85000,0.05,Cash,Ashish,Central
+1002,2025-01-05,C002,Sita Thapa,Female,29,Pokhara,Furniture,Office Chair,2,12000,0.10,Card,Bikash,West
+1003,2025-01-08,C003,Hari KC,Male,35,Lalitpur,Clothing,Jeans,3,2500,0.05,Online,Anil,Central
+1004,2025-01-10,C004,Gita Rai,Female,27,Bhaktapur,Electronics,Headphones,2,3500,0.00,Card,Suman,Central
+1005,2025-01-13,C005,John Smith,Male,41,Kathmandu,Groceries,Rice,5,1800,0.02,Cash,Ashish,Central
+1006,2025-01-15,C006,Anita Gurung,Female,23,Chitwan,Clothing,T-Shirt,4,1200,0.05,Online,Bikash,South
+1007,2025-01-18,C007,Rohan Shrestha,Male,31,Pokhara,Electronics,Smartphone,1,65000,0.08,Card,Anil,West
+1008,2025-01-20,C008,Mina Lama,Female,38,Kathmandu,Furniture,Desk,1,18000,0.10,Cash,Suman,Central
+1009,2025-01-23,C009,Bikash Tamang,Male,26,Lalitpur,Groceries,Cooking Oil,3,2500,0.03,Online,Ashish,Central
+1010,2025-01-25,C010,Nisha Karki,Female,32,Bhaktapur,Electronics,Monitor,2,22000,0.07,Card,Bikash,Central
+1011,2025-02-02,C011,Aman Joshi,Male,28,Kathmandu,Clothing,Jacket,1,5500,0.05,Cash,Anil,Central
+1012,2025-02-04,C012,Sarita KC,Female,36,Pokhara,Groceries,Tea,6,700,0.02,Online,Suman,West
+1013,2025-02-07,C013,Prakash Rai,Male,45,Chitwan,Furniture,Sofa,1,45000,0.12,Card,Ashish,South
+1014,2025-02-09,C014,Rita Sharma,Female,25,Kathmandu,Electronics,Keyboard,3,2500,0.05,Cash,Bikash,Central
+1015,2025-02-12,C015,Sandeep Thapa,Male,39,Lalitpur,Clothing,Shoes,2,4500,0.10,Online,Anil,Central
+1016,2025-02-15,C016,Pooja Gurung,Female,30,Pokhara,Electronics,Tablet,1,32000,0.08,Card,Suman,West
+1017,2025-02-18,C017,Ramesh Karki,Male,34,Bhaktapur,Groceries,Sugar,8,120,0.02,Cash,Ashish,Central
+1018,2025-02-21,C018,Sabina Lama,Female,22,Kathmandu,Furniture,Bookshelf,1,9500,0.05,Online,Bikash,Central
+1019,2025-02-24,C019,Dipak KC,Male,42,Chitwan,Electronics,Printer,1,28000,0.10,Card,Anil,South
+1020,2025-02-27,C020,Manisha Rai,Female,29,Pokhara,Clothing,Dress,2,3800,0.07,Cash,Suman,West
+1021,2025-03-01,C001,Ram Sharma,Male,24,Kathmandu,Electronics,Mouse,2,1500,0.05,Online,Ashish,Central
+1022,2025-03-04,C002,Sita Thapa,Female,29,Pokhara,Furniture,Table,1,15000,0.10,Card,Bikash,West
+1023,2025-03-07,C003,Hari KC,Male,35,Lalitpur,Groceries,Coffee,4,900,0.03,Cash,Anil,Central
+1024,2025-03-10,C004,Gita Rai,Female,27,Bhaktapur,Clothing,Shirt,3,2200,0.05,Online,Suman,Central
+1025,2025-03-13,C005,John Smith,Male,41,Kathmandu,Electronics,TV,1,75000,0.12,Card,Ashish,Central
+1026,2025-03-16,C006,Anita Gurung,Female,23,Chitwan,Furniture,Cabinet,1,16000,0.08,Cash,Bikash,South
+1027,2025-03-19,C007,Rohan Shrestha,Male,31,Pokhara,Electronics,Smartwatch,2,8500,0.05,Online,Anil,West
+1028,2025-03-22,C008,Mina Lama,Female,38,Kathmandu,Groceries,Flour,5,950,0.02,Card,Suman,Central
+1029,2025-03-25,C009,Bikash Tamang,Male,26,Lalitpur,Clothing,Trousers,2,3200,0.06,Cash,Ashish,Central
+1030,2025-03-28,C010,Nisha Karki,Female,32,Bhaktapur,Electronics,Webcam,1,6500,0.05,Online,Bikash,Central
